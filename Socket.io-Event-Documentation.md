@@ -13,4 +13,7 @@
 
 
 # Client
-TBD
+|Type|Parameters|
+|----|----------|
+|state|players|
+|bad info|failures|
